@@ -1,0 +1,1 @@
+{"id": "p2", "latitude": 12.903157, "longitude": 77.508944, "temperature": 28.9, "pressure": 910, "altitude": 758, "battery": 79, "alert": 1}
